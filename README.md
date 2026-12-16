@@ -18,12 +18,30 @@
 
 <!--- ![LeetCode Stats](https://leetcard.jacoblin.cool/kharitonov-egor?border=0&radius=15?theme=dark&font=JetBrains%20Mono) -->
 
-## My projects that I am actually proud of👇
+## Projects
 
  <!--[<img src="https://www.codewars.com/users/kharitonov-egor/badges/small">](https://www.codewars.com/users/kharitonov-egor) -->
 
-- <img src="assets/ieeecs.png" width="16" height="16" align="center" style="vertical-align: middle; margin-right: 4px;"> [ieeecsusf.com](https://www.ieeecsusf.com) - Full-stack website for IEEE Computer Society at USF with auto-synced events, headless CMS, and an admin panel
-- <img src="assets/TechX.png" width="16" height="16" align="center" style="vertical-align: middle; margin-right: 4px;"> [techxflorida.com](https://www.techxflorida.com) - Landing site and registration hub for TechX Florida, a tech conference organized by IEEE Computer Society at USF
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://www.ieeecsusf.com"><img src="assets/ieeecs-home.png" alt="IEEE Computer Society at USF home page" width="100%"></a><br>
+      Website for IEEE Computer Society at USF with auto-synced events, headless CMS, and an admin panel<br>
+      <a href="https://www.ieeecsusf.com">ieeecsusf.com</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://www.techxflorida.com"><img src="assets/techx-home.png" alt="TechX Florida home page" width="100%"></a><br>
+      Landing site and registration hub for TechX Florida, a tech conference by IEEE Computer Society at USF<br>
+      <a href="https://www.techxflorida.com">techxflorida.com</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://www.hawksconnect.com"><img src="assets/hawksconnect-home.png" alt="HawksConnect home page" width="100%"></a><br>
+      Hillsborough College club events in one place, pulled from Instagram flyers with AI<br>
+      <a href="https://www.hawksconnect.com">hawksconnect.com</a><br>
+      <a href="https://github.com/kharitonov-egor/hawksconnect">Code</a>
+    </td>
+  </tr>
+</table>
 
  <!-- # [![wakatime](https://wakatime.com/badge/user/f931925b-f4c5-4a55-97ac-b51912a98888.svg)](https://wakatime.com/@f931925b-f4c5-4a55-97ac-b51912a98888) -->
 
