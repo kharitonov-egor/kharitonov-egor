@@ -27,14 +27,14 @@
     <td width="33%" align="center" valign="top">
       <a href="https://www.ieeecsusf.com"><img src="assets/ieeecs-home.png" alt="IEEE Computer Society at USF home page" width="100%"></a><br>
       Website for IEEE Computer Society at USF with auto-synced events, headless CMS, and an admin panel<br>
-      2.9K+ unique visitors<br>
-      <a href="https://www.ieeecsusf.com">ieeecsusf.com</a>
+      <a href="https://www.ieeecsusf.com">ieeecsusf.com</a><br>
+      2.9K+ unique visitors
     </td>
     <td width="33%" align="center" valign="top">
       <a href="https://www.techxflorida.com"><img src="assets/techx-home.png" alt="TechX Florida home page" width="100%"></a><br>
       Landing site and registration hub for TechX Florida, a tech conference by IEEE Computer Society at USF<br>
-      4.3K+ unique visitors<br>
-      <a href="https://www.techxflorida.com">techxflorida.com</a>
+      <a href="https://www.techxflorida.com">techxflorida.com</a><br>
+      4.3K+ unique visitors
     </td>
     <td width="33%" align="center" valign="top">
       <a href="https://www.hawksconnect.com"><img src="assets/hawksconnect-home.png" alt="HawksConnect home page" width="100%"></a><br>
