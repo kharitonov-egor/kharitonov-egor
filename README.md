@@ -5,7 +5,7 @@
   <tr>
     <td width="33%" align="center" valign="top">SWE @ <a href="https://vc-solutions.net">VC Solutions</a>, early stage startup in Tampa</td>
     <td width="33%" align="center" valign="top">Computer Science at University of South Florida (USF) '27</td>
-    <td width="33%" align="center" valign="top">Vice President @ IEEE Computer Society at USF, student org doing events about software and hardware</td>
+    <td width="33%" align="center" valign="top">Vice President @ <a href="https://www.ieeecsusf.com">IEEE Computer Society at USF</a>, student org doing events about software and hardware</td>
   </tr>
   <tr>
     <td width="33%" align="center" valign="top">Interests: Backend → Observability, Reliability</td>
@@ -27,11 +27,13 @@
     <td width="33%" align="center" valign="top">
       <a href="https://www.ieeecsusf.com"><img src="assets/ieeecs-home.png" alt="IEEE Computer Society at USF home page" width="100%"></a><br>
       Website for IEEE Computer Society at USF with auto-synced events, headless CMS, and an admin panel<br>
+      2.9K+ unique visitors<br>
       <a href="https://www.ieeecsusf.com">ieeecsusf.com</a>
     </td>
     <td width="33%" align="center" valign="top">
       <a href="https://www.techxflorida.com"><img src="assets/techx-home.png" alt="TechX Florida home page" width="100%"></a><br>
       Landing site and registration hub for TechX Florida, a tech conference by IEEE Computer Society at USF<br>
+      4.3K+ unique visitors<br>
       <a href="https://www.techxflorida.com">techxflorida.com</a>
     </td>
     <td width="33%" align="center" valign="top">
