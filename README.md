@@ -3,13 +3,14 @@
 
 <table>
   <tr>
-    <td colspan="2" width="33%" valign="top">SWE @ <a href="https://vc-solutions.net">VC Solutions</a>, early stage startup in Tampa</td>
-    <td colspan="2" width="33%" valign="top">Computer Science at University of South Florida (USF) '27</td>
-    <td colspan="2" width="33%" valign="top">Vice President @ IEEE Computer Society at USF, student org doing events about software and hardware</td>
+    <td width="33%" align="center" valign="top">SWE @ <a href="https://vc-solutions.net">VC Solutions</a>, early stage startup in Tampa</td>
+    <td width="33%" align="center" valign="top">Computer Science at University of South Florida (USF) '27</td>
+    <td width="33%" align="center" valign="top">Vice President @ IEEE Computer Society at USF, student org doing events about software and hardware</td>
   </tr>
   <tr>
-    <td colspan="3" width="50%" align="center" valign="top">Interests: Backend → Observability, Reliability</td>
-    <td colspan="3" width="50%" align="center" valign="top"><a href="https://www.linkedin.com/in/kharitonov-egor/">LinkedIn</a>, <a href="mailto:egakhar@gmail.com">Email</a></td>
+    <td width="33%" align="center" valign="top">Interests: Backend → Observability, Reliability</td>
+    <td width="33%" align="center" valign="top">Go, TypeScript</td>
+    <td width="33%" align="center" valign="top"><a href="https://www.linkedin.com/in/kharitonov-egor/">LinkedIn</a>, <a href="mailto:egakhar@gmail.com">Email</a></td>
   </tr>
 </table>
   
