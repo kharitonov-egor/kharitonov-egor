@@ -9,8 +9,8 @@
   </tr>
   <tr>
     <td width="33%" align="center" valign="top">Interests: Backend → Observability, Reliability</td>
-    <td width="33%" align="center" valign="top">Go, TypeScript</td>
-    <td width="33%" align="center" valign="top"><a href="https://www.linkedin.com/in/kharitonov-egor/">LinkedIn</a>, <a href="mailto:egakhar@gmail.com">Email</a></td>
+    <td width="33%" align="center" valign="top">Languages: Go, TypeScript</td>
+    <td width="33%" align="center" valign="top">Contacts: <a href="https://www.linkedin.com/in/kharitonov-egor/">LinkedIn</a>, <a href="mailto:egakhar@gmail.com">Email</a></td>
   </tr>
 </table>
   
